@@ -1,0 +1,149 @@
+/* Legacy Sports Media - Custom Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  --bg-dark: #070709;
+  --bg-card: #111116;
+  --bg-card-hover: #181822;
+  --accent-orange: #FF5500;
+  --accent-orange-glow: rgba(255, 85, 0, 0.35);
+  --accent-gold: #FFB703;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-highlight: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #F8FAFC;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Typography Utility Classes */
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.font-heading {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-mono-stats {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Basketball Court Ambient Grid Background */
+.court-pattern {
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 100% 100%, rgba(255, 183, 3, 0.05) 0%, transparent 40%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Dynamic Glow & Edge Effects */
+.glow-orange {
+  box-shadow: 0 0 25px var(--accent-orange-glow);
+}
+
+.glow-orange-sm {
+  box-shadow: 0 0 12px var(--accent-orange-glow);
+}
+
+.glow-white {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+.card-glass {
+  background: rgba(17, 17, 22, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-glass:hover {
+  background: rgba(24, 24, 34, 0.85);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+/* Logo Circular Animation */
+.logo-container {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+}
+
+/* Sports Badge Styles */
+.badge-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Animated Play Button Pulse */
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.2); opacity: 0; }
+  100% { transform: scale(0.95); opacity: 0; }
+}
+
+.pulse-ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 9999px;
+  border: 2px solid var(--accent-orange);
+  animation: pulse-ring 2s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262633;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-orange);
+}
+
+/* Video Overlay Gradient */
+.video-overlay-gradient {
+  background: linear-gradient(180deg, rgba(7, 7, 9, 0) 0%, rgba(7, 7, 9, 0.85) 75%, #070709 100%);
+}
+
+/* Active Filter Pill */
+.filter-btn.active {
+  background-color: #FFFFFF;
+  color: #070709;
+  font-weight: 700;
+}
+
+/* Instagram Live Embed Styling */
+iframe[src*="instagram.com"] {
+  border-radius: 14px;
+  background-color: #000000;
+  width: 100%;
+}
+

@@ -1,0 +1,5 @@
+# Ignore large video masters (>100MB GitHub limit)
+assets/videos/*.mp4
+
+# Ignore macOS system files
+.DS_Store

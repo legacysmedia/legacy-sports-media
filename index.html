@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legacy Sports Media | Elite Basketball Highlight Reels & Digital Graphics</title>
+  <meta name="description" content="Premier digital media agency for basketball athletes. Featured work with Texas Tech's Cruz Davis, Ballislife Dunk Champ Vieux Sanneh, NCAA commits & overseas pros.">
+  
+  <!-- Favicon using Logo -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#070709',
+              dark: '#0D0D12',
+              card: '#121218',
+              orange: '#FF5500',
+              gold: '#FFB703',
+              border: 'rgba(255, 255, 255, 0.08)'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts & Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#070709] text-white selection:bg-[#FF5500] selection:text-white min-h-screen flex flex-col font-sans">
+
+  <!-- Ambient Court Glow Background -->
+  <div class="fixed inset-0 court-pattern pointer-events-none z-0 opacity-60"></div>
+
+  <!-- Main Navigation -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <!-- Logo Branding -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-white/20 bg-black flex items-center justify-center shadow-lg group-hover:border-[#FF5500] transition-colors">
+          <img src="assets/logo.jpg" alt="Legacy Sports Media Logo" class="w-full h-full object-cover">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-2xl tracking-wider text-white leading-none group-hover:text-zinc-200 transition-colors">
+            LEGACY
+          </span>
+          <span class="text-[9px] tracking-[0.25em] text-zinc-400 font-bold uppercase -mt-0.5">
+            SPORTS MEDIA
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (Clean & Focused) -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#services" class="hover:text-white transition-colors">Packages & Pricing</a>
+        <a href="#showcase" class="hover:text-white transition-colors">Portfolio</a>
+        <a href="#process" class="hover:text-white transition-colors">How It Works</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Desktop Social & Contact Icons -->
+      <div class="hidden md:flex items-center gap-4">
+        
+        <!-- Instagram Link -->
+        <a href="https://instagram.com/legacysmedia" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-white hover:bg-white/10 transition-colors" title="Follow @legacysmedia on Instagram">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+
+        <!-- X (Twitter) Link -->
+        <a href="https://x.com/legacysmedia" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-white hover:bg-white/10 transition-colors" title="Follow @legacysmedia on X">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+
+        <!-- Email Direct Link -->
+        <a href="mailto:contact@legacysports.media" class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-white hover:bg-white/10 transition-colors" title="Email contact@legacysports.media">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </a>
+
+        <!-- Book CTA -->
+        <a href="#booking" class="relative group px-5 py-2.5 rounded-full text-xs font-bold text-black bg-white hover:bg-zinc-200 transition-all duration-300 shadow-lg hover:shadow-white/20 flex items-center gap-2">
+          <span>Book A Package</span>
+          <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 focus:outline-none" aria-label="Toggle Navigation">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-4 pt-4 pb-6 px-6 rounded-2xl bg-zinc-950/95 border border-white/10 backdrop-blur-xl flex flex-col gap-4 text-center">
+      <a href="#services" class="mobile-link py-2 text-zinc-300 hover:text-white font-semibold">Packages & Pricing</a>
+      <a href="#showcase" class="mobile-link py-2 text-zinc-300 hover:text-white font-semibold">Portfolio</a>
+      <a href="#process" class="mobile-link py-2 text-zinc-300 hover:text-white font-semibold">How It Works</a>
+      <a href="#faq" class="mobile-link py-2 text-zinc-300 hover:text-white font-semibold">FAQ</a>
+      
+      <div class="flex items-center justify-center gap-4 py-2 border-t border-b border-white/10 my-1">
+        <a href="https://instagram.com/legacysmedia" target="_blank" class="text-zinc-400 hover:text-white text-xs font-semibold flex items-center gap-1.5">
+          <span>IG: @legacysmedia</span>
+        </a>
+        <span class="text-zinc-600">|</span>
+        <a href="https://x.com/legacysmedia" target="_blank" class="text-zinc-400 hover:text-white text-xs font-semibold flex items-center gap-1.5">
+          <span>X: @legacysmedia</span>
+        </a>
+      </div>
+
+      <a href="mailto:contact@legacysports.media" class="text-xs text-[#FF5500] font-mono-stats">contact@legacysports.media</a>
+      <a href="#booking" class="mobile-link py-3 rounded-full bg-[#FF5500] text-white font-bold text-center">Book Your Package</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="flex-grow z-10 pt-32 pb-20">
+    <section class="relative px-6 md:px-12 max-w-7xl mx-auto text-center flex flex-col items-center justify-center">
+      
+      <!-- Top Announcement Pill -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs md:text-sm font-medium text-zinc-300 mb-8 backdrop-blur-md">
+        <span class="flex h-2 w-2 rounded-full bg-[#FF5500] animate-ping"></span>
+        <span class="text-white font-semibold">🏀 Trusted by NCAA D1 Stars, OTE Alums & Overseas Pros</span>
+        <span class="text-zinc-500">|</span>
+        <span class="text-[#FFB703]">Big 12 • A-10 • Mountain West • CAA • Patriot League • OTE • FIBA</span>
+      </div>
+
+      <!-- Main Catchy Headline -->
+      <h1 class="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-display uppercase tracking-tight leading-[0.9] text-white max-w-5xl">
+        TURN YOUR GAME INTO A <br class="hidden sm:inline">
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-100 to-zinc-500">
+          LEGACY.
+        </span>
+      </h1>
+
+      <!-- Subheadline with Ample Spacing -->
+      <p class="mt-6 text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl leading-relaxed">
+        Elite highlight tapes, scout-ready recruitment reels, and pro-grade digital graphic packages tailored specifically for basketball athletes from high school to the pros.
+      </p>
+
+      <!-- Primary Action Buttons -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+        <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-full bg-[#FF5500] hover:bg-[#e04b00] text-white text-base font-bold transition-all duration-300 glow-orange flex items-center justify-center gap-2">
+          <span>Explore Packages</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </a>
+        <a href="#showcase" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white text-base font-semibold backdrop-blur-md transition-all duration-300 flex items-center justify-center gap-3 group">
+          <div class="w-6 h-6 rounded-full bg-white text-black flex items-center justify-center group-hover:scale-110 transition-transform">
+            <svg class="w-3 h-3 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <span>View Verified Athlete Roster</span>
+        </a>
+      </div>
+
+      <!-- Quick Proof / Metrics Bar -->
+      <div class="mt-16 w-full grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl pt-8 border-t border-white/10">
+        <div class="p-5 rounded-2xl bg-white/[0.02] border border-white/5">
+          <div class="text-3xl md:text-4xl font-display text-white">500+</div>
+          <div class="text-xs text-zinc-400 font-medium uppercase tracking-wider mt-1">Athletes Featured</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white/[0.02] border border-white/5">
+          <div class="text-3xl md:text-4xl font-display text-[#FF5500]">D1 & PRO</div>
+          <div class="text-xs text-zinc-400 font-medium uppercase tracking-wider mt-1">Verified Track Record</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white/[0.02] border border-white/5">
+          <div class="text-3xl md:text-4xl font-display text-white">48H</div>
+          <div class="text-xs text-zinc-400 font-medium uppercase tracking-wider mt-1">Average Turnaround</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white/[0.02] border border-white/5">
+          <div class="text-3xl md:text-4xl font-display text-[#FFB703]">4K & 9:16</div>
+          <div class="text-xs text-zinc-400 font-medium uppercase tracking-wider mt-1">IG, X & Scout Formats</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Services & Pricing Section (Prioritized Immediately After Hero) -->
+    <section id="services" class="mt-16 py-20 px-6 md:px-12 max-w-7xl mx-auto relative border-t border-white/10">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="badge-tag bg-[#FF5500]/15 text-[#FF5500] border border-[#FF5500]/30 mb-3">
+          Digital Media Packages
+        </span>
+        <h2 class="text-4xl md:text-6xl font-display uppercase tracking-tight text-white">
+          PACKAGES FOR NEXT-LEVEL ATHLETES
+        </h2>
+        <p class="text-zinc-400 text-base mt-3">
+          Whether you need a fast $50 Mid-Season Highlight Tape, a full-season scout reel, or a commitment drop — pick your package and book in under 2 minutes.
+        </p>
+
+        <!-- Payment Badges Bar -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs text-zinc-400">
+          <span class="font-mono-stats text-zinc-500 uppercase tracking-wider">Accepted Payment Options:</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white font-semibold flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-blue-400"></span> Square Invoice
+          </span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white font-semibold flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-cyan-400"></span> Venmo
+          </span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white font-semibold flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-purple-400"></span> Zelle
+          </span>
+        </div>
+      </div>
+
+      <!-- 4 Tier Package Cards (Including Featured $50 Mid-Season Highlight Tape) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+        
+        <!-- Package 0: $50 Mid-Season Highlight Tape (Clearly Featured Entry Offer) -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between border border-[#FFB703]/50 relative bg-[#12121a]">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap">
+            <span class="px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#FFB703] text-black shadow-lg">
+              Mid-Season Special
+            </span>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-xs font-mono-stats uppercase tracking-wider text-[#FFB703] font-semibold">Mid-Season Tape</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#FFB703]/15 text-[#FFB703]">Best Entry</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mt-3">Mid-Season Highlight Tape</h3>
+            <p class="text-zinc-400 text-sm mt-1">Fast, high-impact mid-season highlight cut to keep coaches and scouts locked in.</p>
+            
+            <div class="mt-6 flex items-baseline gap-1">
+              <span class="text-4xl font-display text-[#FFB703]">$50</span>
+              <span class="text-xs text-zinc-500 font-mono-stats">/ one-time</span>
+            </div>
+
+            <ul class="mt-7 space-y-3 text-sm text-zinc-300">
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FFB703] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>45-60 Second Mid-Season Cut</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FFB703] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>9:16 Vertical or 3:4 Portrait</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FFB703] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Beat-Synced Cuts & Color Grade</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FFB703] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>1080p High-Res Master Export</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <button onclick="scrollToIntake('Mid-Season Highlight Tape')" class="w-full py-3 rounded-full bg-[#FFB703] hover:bg-amber-400 text-black font-bold text-sm transition-all duration-300 shadow-lg">
+              Book $50 Mid-Season Tape
+            </button>
+            <p class="text-center text-[11px] text-zinc-500 mt-2 font-mono-stats">Square • Venmo • Zelle</p>
+          </div>
+        </div>
+
+        <!-- Package 1: The Rookie -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between border border-white/10 relative">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono-stats uppercase tracking-wider text-zinc-400 font-semibold">Single Event Tape</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/10 text-zinc-300">Fast Start</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mt-3">The Rookie Reel</h3>
+            <p class="text-zinc-400 text-sm mt-1">Perfect for single tournament runs, showcase camps, or individual game highlights.</p>
+            
+            <div class="mt-6 flex items-baseline gap-1">
+              <span class="text-4xl font-display text-white">$149</span>
+              <span class="text-xs text-zinc-500 font-mono-stats">/ one-time</span>
+            </div>
+
+            <ul class="mt-7 space-y-3 text-sm text-zinc-300">
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>60-90 Second Highlight Reel</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>9:16 Vertical or 3:4 Portrait Cut</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Basic Stat Overlay (Points, Reb, Ast)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>1080p Full HD Export</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <button onclick="scrollToIntake('The Rookie Reel')" class="w-full py-3 rounded-full bg-white/10 hover:bg-white text-white hover:text-black font-semibold text-sm transition-all duration-300">
+              Select Rookie Package
+            </button>
+            <p class="text-center text-[11px] text-zinc-500 mt-2 font-mono-stats">Square • Venmo • Zelle</p>
+          </div>
+        </div>
+
+        <!-- Package 2: The Recruiter (Featured / Best Value) -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between border-2 border-[#FF5500] relative bg-[#12121c] glow-orange-sm transform xl:-translate-y-2">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap">
+            <span class="px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#FF5500] text-white shadow-lg">
+              Most Popular • Scout Choice
+            </span>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-xs font-mono-stats uppercase tracking-wider text-[#FF5500] font-semibold">Full Season Mixtape</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#FF5500]/20 text-[#FF5500]">Recruiting Ready</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mt-3">The Recruiter Package</h3>
+            <p class="text-zinc-400 text-sm mt-1">Our flagship package designed specifically to send to college coaches and scouts.</p>
+            
+            <div class="mt-6 flex items-baseline gap-1">
+              <span class="text-4xl font-display text-white">$299</span>
+              <span class="text-xs text-zinc-500 font-mono-stats">/ one-time</span>
+            </div>
+
+            <ul class="mt-7 space-y-3 text-sm text-zinc-200">
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span class="font-semibold">Full Season / AAU Mixtape (2-3 Min)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Scout-Ready Bio Slide (GPA, Class, Hudl)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>2x Social Reels (9:16 or 3:4 Portrait)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span class="font-semibold text-[#FFB703]">1x Custom Commitment / Offer Graphic</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-[#FF5500] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>4K Ultra HD Export + Raw Link Access</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <button onclick="scrollToIntake('The Recruiter Package')" class="w-full py-3.5 rounded-full bg-[#FF5500] hover:bg-[#e04b00] text-white font-bold text-sm transition-all duration-300 shadow-lg glow-orange-sm">
+              Get Recruiter Package
+            </button>
+            <p class="text-center text-[11px] text-[#FF5500] mt-2 font-mono-stats font-semibold">Square • Venmo • Zelle Accepted</p>
+          </div>
+        </div>
+
+        <!-- Package 3: The All-American (Pro Franchise Kit) -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between border border-white/10 relative">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono-stats uppercase tracking-wider text-amber-400 font-semibold">Full Brand & Media Kit</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/20 text-amber-400">Pro Kit</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mt-3">The All-American</h3>
+            <p class="text-zinc-400 text-sm mt-1">Complete athlete branding suite for top recruits, AAU stars, and future pros.</p>
+            
+            <div class="mt-6 flex items-baseline gap-1">
+              <span class="text-4xl font-display text-white">$549</span>
+              <span class="text-xs text-zinc-500 font-mono-stats">/ one-time</span>
+            </div>
+
+            <ul class="mt-7 space-y-3 text-sm text-zinc-300">
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span class="font-semibold text-white">Cinematic Hype Mixtape (Up to 4 min)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>3x Custom Graphics (Commit, Gameday, Card)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Pro FX: Slow-mo Isolations & Speed Ramps</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>3x Social Cuts (9:16 or 3:4 Portrait)</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span class="font-semibold text-white">1-on-1 Creative Direction & Revisions</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <button onclick="scrollToIntake('The All-American Brand Kit')" class="w-full py-3 rounded-full bg-white/10 hover:bg-white text-white hover:text-black font-semibold text-sm transition-all duration-300">
+              Select All-American Kit
+            </button>
+            <p class="text-center text-[11px] text-zinc-500 mt-2 font-mono-stats">Square • Venmo • Zelle</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Social Drops & Real Work (100% Black Theme • Zero White Box) -->
+    <section id="social-feed" class="py-20 px-6 md:px-12 max-w-7xl mx-auto border-t border-white/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-zinc-300 mb-3">
+            <span class="text-[#FF5500]">●</span> Featured Drops
+          </div>
+          <h2 class="text-4xl md:text-5xl font-display uppercase tracking-tight text-white">
+            AS SEEN ON @LEGACYSMEDIA
+          </h2>
+          <p class="text-zinc-400 text-sm md:text-base mt-2 max-w-xl leading-relaxed">
+            Real athlete edits, commitment graphics, and game performances featured on our official Instagram and X feeds.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3 mt-6 md:mt-0">
+          <a href="https://instagram.com/legacysmedia" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white text-xs font-bold flex items-center gap-2 hover:opacity-95 transition-opacity shadow-lg">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <span>Follow on Instagram</span>
+          </a>
+          <a href="https://x.com/legacysmedia" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white text-black text-xs font-bold flex items-center gap-2 hover:bg-zinc-200 transition-colors shadow-lg">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>Follow on X</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Real Athlete Graphic Drops (Spacious 4-Card Grid • Pitch Black) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Drop 1: Cruz Davis -->
+        <div class="group relative rounded-2xl overflow-hidden card-glass border border-white/10 bg-[#0e0e13] hover:border-[#FF5500]/60 transition-all duration-300 cursor-pointer" onclick="openItemModal(portfolioItems[0])">
+          <div class="relative w-full aspect-[4/5] overflow-hidden bg-black">
+            <img src="assets/cruz-davis.jpg" alt="Cruz Davis Texas Tech" class="w-full h-full object-cover filter brightness-95 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e13] via-transparent to-black/40"></div>
+            
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-red-600/90 text-white backdrop-blur-md">
+                BIG 12 • UPSET #3
+              </span>
+            </div>
+            
+            <div class="absolute top-3 right-3">
+              <span class="p-2 rounded-full bg-black/70 border border-white/20 text-white text-xs flex items-center justify-center">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="p-4 text-left">
+            <span class="text-[10px] font-mono-stats text-[#FF5500] uppercase font-bold tracking-wider">Texas Tech Red Raiders</span>
+            <h4 class="text-base font-bold text-white truncate mt-1">Cruz Davis Upset Graphic</h4>
+            <p class="text-xs text-zinc-400 mt-1 font-mono-stats">2026 CAA Player of the Year</p>
+          </div>
+        </div>
+
+        <!-- Drop 2: Vieux Sanneh -->
+        <div class="group relative rounded-2xl overflow-hidden card-glass border border-white/10 bg-[#0e0e13] hover:border-[#FF5500]/60 transition-all duration-300 cursor-pointer" onclick="openItemModal(portfolioItems[1])">
+          <div class="relative w-full aspect-[4/5] overflow-hidden bg-black">
+            <img src="assets/vieux-sanneh.jpg" alt="Vieux Sanneh Dunk Mixtape" class="w-full h-full object-cover filter brightness-95 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e13] via-transparent to-black/40"></div>
+            
+            <div class="absolute top-3 left-3 flex items-center gap-1.5">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-[#FF5500] text-white backdrop-blur-md">
+                50" VERTICAL
+              </span>
+              <span class="px-2 py-1 rounded-md text-[10px] font-bold bg-black/80 border border-white/20 text-white flex items-center gap-1">
+                <svg class="w-2.5 h-2.5 fill-[#FF5500]" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                REEL
+              </span>
+            </div>
+
+            <div class="absolute top-3 right-3">
+              <span class="p-2 rounded-full bg-black/70 border border-white/20 text-white text-xs flex items-center justify-center group-hover:bg-[#FF5500] group-hover:border-[#FF5500] transition-colors">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </div>
+
+            <!-- Hover Play Prompt -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div class="w-12 h-12 rounded-full bg-[#FF5500] text-white flex items-center justify-center shadow-2xl transform scale-90 group-hover:scale-100 transition-transform">
+                <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 text-left">
+            <span class="text-[10px] font-mono-stats text-[#FFB703] uppercase font-bold tracking-wider">Pratt CC Beavers • Dunk Reel</span>
+            <h4 class="text-base font-bold text-white truncate mt-1">Vieux Sanneh Dunk Tape</h4>
+            <p class="text-xs text-zinc-400 mt-1 font-mono-stats">Click to watch full 1080p cut</p>
+          </div>
+        </div>
+
+        <!-- Drop 3: Isaiah Broady -->
+        <div class="group relative rounded-2xl overflow-hidden card-glass border border-white/10 bg-[#0e0e13] hover:border-[#FF5500]/60 transition-all duration-300 cursor-pointer" onclick="openItemModal(portfolioItems[2])">
+          <div class="relative w-full aspect-[4/5] overflow-hidden bg-black">
+            <img src="assets/isaiah-broady.jpg" alt="Isaiah Broady CSUDH Commitment" class="w-full h-full object-cover filter brightness-95 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e13] via-transparent to-black/40"></div>
+            
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-amber-500/90 text-black backdrop-blur-md">
+                CSUDH COMMIT
+              </span>
+            </div>
+
+            <div class="absolute top-3 right-3">
+              <span class="p-2 rounded-full bg-black/70 border border-white/20 text-white text-xs flex items-center justify-center">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="p-4 text-left">
+            <span class="text-[10px] font-mono-stats text-amber-400 uppercase font-bold tracking-wider">CSUDH Toros (NCAA D2)</span>
+            <h4 class="text-base font-bold text-white truncate mt-1">Isaiah Broady Signing</h4>
+            <p class="text-xs text-zinc-400 mt-1 font-mono-stats">All-Lone Star Conference 3rd Team</p>
+          </div>
+        </div>
+
+        <!-- Drop 4: Gavin Welch -->
+        <div class="group relative rounded-2xl overflow-hidden card-glass border border-white/10 bg-[#0e0e13] hover:border-[#FF5500]/60 transition-all duration-300 cursor-pointer" onclick="openItemModal(portfolioItems[3])">
+          <div class="relative w-full aspect-[4/5] overflow-hidden bg-black">
+            <img src="assets/gavin-welch.jpg" alt="Gavin Welch Eastern Illinois" class="w-full h-full object-cover filter brightness-95 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e13] via-transparent to-black/40"></div>
+            
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-blue-600/90 text-white backdrop-blur-md">
+                EASTERN ILLINOIS
+              </span>
+            </div>
+
+            <div class="absolute top-3 right-3">
+              <span class="p-2 rounded-full bg-black/70 border border-white/20 text-white text-xs flex items-center justify-center">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="p-4 text-left">
+            <span class="text-[10px] font-mono-stats text-blue-400 uppercase font-bold tracking-wider">Eastern Illinois (OVC)</span>
+            <h4 class="text-base font-bold text-white truncate mt-1">Gavin Welch Commitment</h4>
+            <p class="text-xs text-zinc-400 mt-1 font-mono-stats">OVC Newcomer of the Week</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Showcase / Portfolio Section (3-Column Spacious Grid) -->
+    <section id="showcase" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="badge-tag bg-white/10 text-zinc-300 border border-white/10 mb-3">
+            Verified Athlete Portfolio
+          </span>
+          <h2 class="text-4xl md:text-6xl font-display uppercase tracking-tight text-white">
+            THE LEGACY ASSET VAULT
+          </h2>
+          <p class="text-zinc-400 text-sm md:text-base mt-2 max-w-xl leading-relaxed">
+            High-res graphics and highlight assets for college stars, JUCO phenoms, NCAA commits, and international pros.
+          </p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="flex flex-wrap items-center gap-2 mt-6 md:mt-0">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs font-bold transition-all border border-transparent">
+            All Athletes
+          </button>
+          <button data-filter="mixtapes" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-zinc-900 text-zinc-400 border border-white/10 hover:text-white transition-all">
+            Mixtapes & Dunks
+          </button>
+          <button data-filter="commitments" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-zinc-900 text-zinc-400 border border-white/10 hover:text-white transition-all">
+            Commitment Graphics
+          </button>
+          <button data-filter="gameday" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-zinc-900 text-zinc-400 border border-white/10 hover:text-white transition-all">
+            Gameday Features
+          </button>
+          <button data-filter="pro" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-zinc-900 text-zinc-400 border border-white/10 hover:text-white transition-all">
+            Pro Overseas Series
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Portfolio Grid (Rendered by js/app.js) -->
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered by js/app.js with high-res native graphics in 100% black cards -->
+      </div>
+    </section>
+
+    <!-- How It Works (3 Steps) -->
+    <section id="process" class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-white/10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="badge-tag bg-white/10 text-zinc-300 border border-white/10 mb-3">
+          Seamless Workflow
+        </span>
+        <h2 class="text-4xl md:text-5xl font-display uppercase tracking-tight text-white">
+          HOW LEGACY SPORTS MEDIA WORKS
+        </h2>
+        <p class="text-zinc-400 text-sm mt-2">
+          We take raw game footage and phone clips and turn them into viral, coach-ready assets in 3 simple steps.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        
+        <!-- Step 1 -->
+        <div class="card-glass rounded-3xl p-8 relative">
+          <div class="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-white font-display text-2xl mb-6">
+            01
+          </div>
+          <h3 class="text-xl font-bold text-white">Drop High-Res Footage</h3>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+            Submit <strong class="text-white">high-resolution footage only</strong> via Google Drive, Dropbox, or iMessage (<strong class="text-white">contact@legacysports.media</strong>). Low-quality screen recordings are not accepted.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="card-glass rounded-3xl p-8 relative">
+          <div class="w-14 h-14 rounded-2xl bg-[#FF5500]/20 border border-[#FF5500]/40 flex items-center justify-center text-[#FF5500] font-display text-2xl mb-6">
+            02
+          </div>
+          <h3 class="text-xl font-bold text-white">Elite Editing & Design</h3>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+            We isolate your best plays, sync transitions to custom audio beats, build player identification graphics, and master colors in 4K.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="card-glass rounded-3xl p-8 relative">
+          <div class="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-white font-display text-2xl mb-6">
+            03
+          </div>
+          <h3 class="text-xl font-bold text-white">Own Your Recruitment</h3>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+            Get high-res files delivered directly to your inbox. Post straight to Instagram and X, or send the direct link to college coaches.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Athlete Intake / Booking Form Section -->
+    <section id="booking" class="py-24 px-6 md:px-12 max-w-5xl mx-auto">
+      <div class="card-glass rounded-3xl p-8 md:p-12 border border-white/15 relative overflow-hidden">
+        
+        <!-- Background Glow Accent -->
+        <div class="absolute -top-32 -right-32 w-80 h-80 bg-[#FF5500]/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-xl mx-auto text-center mb-10">
+          <div class="w-16 h-16 rounded-full overflow-hidden border border-white/20 mx-auto mb-4 bg-black">
+            <img src="assets/logo.jpg" alt="Legacy Sports Media" class="w-full h-full object-cover">
+          </div>
+          <span class="badge-tag bg-[#FF5500]/20 text-[#FF5500] border border-[#FF5500]/30 mb-2">
+            Get Started Today
+          </span>
+          <h2 class="text-4xl md:text-5xl font-display uppercase tracking-tight text-white mt-2">
+            BOOK YOUR ATHLETE PACKAGE
+          </h2>
+          <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+            Fill in your athlete details below. We'll review your film, confirm your package, and start production immediately.
+          </p>
+          <p class="text-xs text-zinc-500 mt-2">
+            Have questions first? Email us directly at <a href="mailto:contact@legacysports.media" class="text-white hover:text-[#FF5500] underline font-semibold">contact@legacysports.media</a> or DM <a href="https://instagram.com/legacysmedia" target="_blank" class="text-white hover:text-[#FF5500] underline font-semibold">@legacysmedia</a>
+          </p>
+        </div>
+
+        <!-- Interactive Form -->
+        <form id="athlete-intake-form" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- Athlete Name -->
+            <div>
+              <label for="athlete-name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Athlete Full Name *
+              </label>
+              <input type="text" id="athlete-name" required placeholder="e.g. Marcus Reed" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            </div>
+
+            <!-- Graduation Class -->
+            <div>
+              <label for="athlete-class" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Level / Graduation Class *
+              </label>
+              <select id="athlete-class" required class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+                <option value="2025">Class of 2025 (Senior)</option>
+                <option value="2026" selected>Class of 2026 (Junior)</option>
+                <option value="2027">Class of 2027 (Sophomore)</option>
+                <option value="2028">Class of 2028 (Freshman)</option>
+                <option value="JUCO / Transfer" selected>JUCO / Transfer Portal</option>
+                <option value="Pro / Overseas">Pro / Overseas Free Agent</option>
+              </select>
+            </div>
+
+            <!-- Email Address -->
+            <div>
+              <label for="athlete-email" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Email Address (Player or Parent) *
+              </label>
+              <input type="email" id="athlete-email" required placeholder="athlete@example.com" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            </div>
+
+            <!-- Phone Number -->
+            <div>
+              <label for="athlete-phone" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Cell Phone (For SMS & WhatsApp updates) *
+              </label>
+              <input type="tel" id="athlete-phone" required placeholder="(555) 000-0000" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            </div>
+
+            <!-- High School / AAU Team -->
+            <div>
+              <label for="athlete-team" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Current School, College, or Club Team *
+              </label>
+              <input type="text" id="athlete-team" required placeholder="e.g. Pratt CC / Texas Tech / Southern Elite AAU" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            </div>
+
+            <!-- Position & Height -->
+            <div>
+              <label for="athlete-pos" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                Primary Position & Height *
+              </label>
+              <input type="text" id="athlete-pos" required placeholder="e.g. Guard • 6'3&quot;" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            </div>
+
+          </div>
+
+          <!-- Package Selection Dropdown -->
+          <div>
+            <label for="package-select" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              Select Desired Package *
+            </label>
+            <select id="package-select" required class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/15 text-white focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm font-semibold">
+              <option value="Mid-Season Highlight Tape">Mid-Season Highlight Tape — $50 (Featured 45-60s Cut)</option>
+              <option value="The Rookie Reel">The Rookie Reel — $149 (Single Game / Showcase 60-90s)</option>
+              <option value="The Recruiter Package" selected>The Recruiter Package — $299 (Full Season Mixtape + Commitment Graphic)</option>
+              <option value="The All-American Brand Kit">The All-American Brand Kit — $549 (Pro Suite: Mixtape + 3 Graphics + Cuts)</option>
+              <option value="Custom Graphic Only">Custom Graphics Only — $89 (Commitment / Gameday / Card)</option>
+              <option value="Team / Tournament Coverage">Full Team / Tournament In-Person Coverage (Contact For Quote)</option>
+            </select>
+          </div>
+
+          <!-- Video Format Preference Selector (9:16 Vertical or 3:4 Portrait Only) -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              Video Format Preference *
+            </label>
+            <input type="hidden" id="preferred-format" value="9:16 Vertical (Instagram Reels / X mobile)">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" data-format="9:16 Vertical (Instagram Reels / X mobile)" class="format-option-btn py-3.5 px-4 rounded-xl border border-[#FF5500] bg-[#FF5500]/15 text-white font-semibold text-xs flex items-center justify-between transition-all text-left">
+                <div>
+                  <div class="text-sm font-bold">9:16 Vertical</div>
+                  <div class="text-[11px] text-zinc-300 mt-0.5">Instagram Reels / X mobile</div>
+                </div>
+                <span class="w-4 h-7 rounded border-2 border-[#FF5500] bg-[#FF5500]/20 flex-shrink-0"></span>
+              </button>
+              <button type="button" data-format="3:4 Portrait (Carousel / feed posts)" class="format-option-btn py-3.5 px-4 rounded-xl border border-white/10 bg-black/40 text-zinc-400 font-semibold text-xs flex items-center justify-between transition-all text-left">
+                <div>
+                  <div class="text-sm font-bold">3:4 Portrait</div>
+                  <div class="text-[11px] text-zinc-400 mt-0.5">Carousel / feed posts</div>
+                </div>
+                <span class="w-5 h-6 rounded border-2 border-zinc-500 bg-white/5 flex-shrink-0"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Preferred Payment Method Selector -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              Preferred Payment Method *
+            </label>
+            <input type="hidden" id="preferred-payment" value="Square Invoice">
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-method="Square Invoice" class="payment-method-btn py-3 px-4 rounded-xl border border-[#FF5500] bg-[#FF5500]/15 text-white font-semibold text-xs flex flex-col items-center gap-1 transition-all">
+                <span class="text-sm font-bold">Square</span>
+                <span class="text-[10px] text-zinc-400">Card / Apple Pay</span>
+              </button>
+              <button type="button" data-method="Venmo" class="payment-method-btn py-3 px-4 rounded-xl border border-white/10 bg-black/40 text-zinc-400 font-semibold text-xs flex flex-col items-center gap-1 transition-all">
+                <span class="text-sm font-bold">Venmo</span>
+                <span class="text-[10px] text-zinc-400">@handle transfer</span>
+              </button>
+              <button type="button" data-method="Zelle" class="payment-method-btn py-3 px-4 rounded-xl border border-white/10 bg-black/40 text-zinc-400 font-semibold text-xs flex flex-col items-center gap-1 transition-all">
+                <span class="text-sm font-bold">Zelle</span>
+                <span class="text-[10px] text-zinc-400">Direct Bank</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Footage Link & Quality Policy -->
+          <div>
+            <label for="footage-link" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              High-Resolution Footage Source (Google Drive, Dropbox, or iMessage) *
+            </label>
+            <input type="text" id="footage-link" required placeholder="Paste Google Drive / Dropbox link, or note 'Sent via iMessage'" class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm">
+            <div class="mt-2 p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 text-[11px] text-amber-200 leading-relaxed">
+              <strong class="text-[#FFB703] uppercase tracking-wider">Footage Quality Policy:</strong> Submit <strong>high-resolution footage only</strong> via Google Drive (set to "Anyone with the link"), Dropbox, or iMessage. <strong>Low-quality screen recordings are not accepted.</strong>
+            </div>
+          </div>
+
+          <!-- Special Notes -->
+          <div>
+            <label for="athlete-notes" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+              Special Notes / Music Vibe / Best Plays To Highlight
+            </label>
+            <textarea id="athlete-notes" rows="3" placeholder="Tell us your jersey number, music beat preferences, or timestamps of your best dunks/blocks..." class="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/15 text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5500] focus:ring-1 focus:ring-[#FF5500] text-sm"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-4">
+            <button type="submit" class="w-full py-4 rounded-full bg-[#FF5500] hover:bg-[#e04b00] text-white font-bold text-base transition-all duration-300 glow-orange flex items-center justify-center gap-2">
+              <span>Submit Athlete Intake & Reserve Spot</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+            <div class="mt-3 flex items-center justify-center gap-4 text-xs text-zinc-500 font-mono-stats">
+              <span>🔒 Square, Venmo & Zelle Ready</span>
+              <span>•</span>
+              <span>⚡ Fast 48-Hour Turnaround</span>
+              <span>•</span>
+              <span>100% Satisfaction Revision</span>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- Player Wall / Accolades Showcase -->
+    <section id="athletes" class="py-20 px-6 md:px-12 max-w-7xl mx-auto border-t border-white/10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="badge-tag bg-white/10 text-zinc-300 border border-white/10 mb-3">
+          Verified Player Accolades
+        </span>
+        <h2 class="text-4xl md:text-5xl font-display uppercase tracking-tight text-white">
+          POWERING THE GAME'S TOP TALENT
+        </h2>
+        <p class="text-zinc-400 text-sm mt-2">
+          From college basketball upsets to international pro leagues, athletes choose Legacy Sports Media to elevate their brand.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Player 1: Vieux Sanneh -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-[#FF5500] uppercase font-bold tracking-wider mb-2">
+              2025 Ballislife Dunk Champ
+            </div>
+            <h4 class="text-xl font-bold text-white">Vieux Sanneh</h4>
+            <p class="text-xs text-zinc-400 mb-4">Pratt CC Beavers • Palmdale, CA</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "Legacy Sports Media captures the true bounce and speed. Having a team that understands elite highlight pacing helped my dunks and scoring mixtapes go completely viral."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>50" Measured Vertical</span>
+            <span class="text-white font-semibold">Ballislife Champ</span>
+          </div>
+        </div>
+
+        <!-- Player 2: Cruz Davis -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-red-400 uppercase font-bold tracking-wider mb-2">
+              Big 12 Star / CAA POTY
+            </div>
+            <h4 class="text-xl font-bold text-white">Cruz Davis</h4>
+            <p class="text-xs text-zinc-400 mb-4">Texas Tech Red Raiders</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "When we took down #3 Illinois, Legacy delivered high-level gameday graphics right away. Pro visuals that college programs and fans notice instantly."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>CAA Player of the Year</span>
+            <span class="text-white font-semibold">Texas Tech Red Raiders</span>
+          </div>
+        </div>
+
+        <!-- Player 3: Santonio Waide -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-[#FF5500] uppercase font-bold tracking-wider mb-2">
+              Overtime Elite Alum / JUCO
+            </div>
+            <h4 class="text-xl font-bold text-white">Santonio Waide</h4>
+            <p class="text-xs text-zinc-400 mb-4">Gulf Coast State Commodores</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "Coming out of Overtime Elite, you're used to pro media standards. Legacy Sports Media produces visuals at that exact elite level."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>Former OTE Cold Hearts</span>
+            <span class="text-white font-semibold">Panhandle Conference</span>
+          </div>
+        </div>
+
+        <!-- Player 4: Zine Eddine Bedri -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-red-400 uppercase font-bold tracking-wider mb-2">
+              Qatar National Team / MWC
+            </div>
+            <h4 class="text-xl font-bold text-white">Zine Eddine Bedri</h4>
+            <p class="text-xs text-zinc-400 mb-4">San Jose State • Doha, Qatar</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "Playing international FIBA basketball and Division I in the Mountain West requires a sharp digital footprint. Legacy delivers every single time."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>6'9" National Team Forward</span>
+            <span class="text-white font-semibold">FIBA Asia & MWC</span>
+          </div>
+        </div>
+
+        <!-- Player 5: Djahi Binet -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-purple-400 uppercase font-bold tracking-wider mb-2">
+              European Professional
+            </div>
+            <h4 class="text-xl font-bold text-white">Djahi Binet</h4>
+            <p class="text-xs text-zinc-400 mb-4">Bakken Bears (FIBA Europe) • Nice, France</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "Transitioning from Division I at Southern Miss to pro ball overseas in Europe, clean branding and 4K film made all the difference with international scouts."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>Sun Belt POTW (31 pts)</span>
+            <span class="text-white font-semibold">Bakken Bears Pro</span>
+          </div>
+        </div>
+
+        <!-- Player 6: Rocco Lamuno -->
+        <div class="card-glass rounded-2xl p-6 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono-stats text-amber-400 uppercase font-bold tracking-wider mb-2">
+              Patriot League D1 Commit
+            </div>
+            <h4 class="text-xl font-bold text-white">Rocco Lamuno</h4>
+            <p class="text-xs text-zinc-400 mb-4">Bucknell Bison (Ex-Spring Hill)</p>
+            <p class="text-zinc-300 text-sm leading-relaxed italic">
+              "Transferring from D2 to D1, my film had to speak loud and clear. Legacy's commitment drop generated immediate momentum with fans and coaches."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500 font-mono-stats">
+            <span>D2-to-D1 Transfer Standout</span>
+            <span class="text-white font-semibold">Bucknell Bison</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
+      <div class="text-center mb-14">
+        <span class="badge-tag bg-white/10 text-zinc-300 border border-white/10 mb-3">
+          Questions & Answers
+        </span>
+        <h2 class="text-4xl md:text-5xl font-display uppercase tracking-tight text-white">
+          FREQUENTLY ASKED QUESTIONS
+        </h2>
+      </div>
+
+      <div class="space-y-4">
+        
+        <!-- FAQ 1 -->
+        <div class="card-glass rounded-2xl overflow-hidden border border-white/10">
+          <button class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left text-base font-bold text-white hover:text-[#FF5500] transition-colors">
+            <span>How should I submit my game footage?</span>
+            <svg class="faq-icon w-5 h-5 text-zinc-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm text-zinc-400 leading-relaxed border-t border-white/5 pt-4">
+            Submit <strong class="text-white">high-resolution footage only</strong> via Google Drive ("Anyone with the link can view"), Dropbox, or iMessage. Low-quality screen recordings are not accepted. You can also send your link directly to <a href="mailto:contact@legacysports.media" class="text-[#FF5500] underline">contact@legacysports.media</a>.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="card-glass rounded-2xl overflow-hidden border border-white/10">
+          <button class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left text-base font-bold text-white hover:text-[#FF5500] transition-colors">
+            <span>What payment methods do you accept?</span>
+            <svg class="faq-icon w-5 h-5 text-zinc-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm text-zinc-400 leading-relaxed border-t border-white/5 pt-4">
+            We accept Square invoices (Credit Card, Debit, Apple Pay), Venmo, and Zelle. Once you submit your intake, we send you an invoice or payment request for your chosen method.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="card-glass rounded-2xl overflow-hidden border border-white/10">
+          <button class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left text-base font-bold text-white hover:text-[#FF5500] transition-colors">
+            <span>What is the typical turnaround time?</span>
+            <svg class="faq-icon w-5 h-5 text-zinc-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm text-zinc-400 leading-relaxed border-t border-white/5 pt-4">
+            Our standard turnaround is 48 to 72 hours from the moment we receive your footage. We also offer 24-hour rush delivery on our All-American package for urgent recruiting dead periods or tournament weekends.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="card-glass rounded-2xl overflow-hidden border border-white/10">
+          <button class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left text-base font-bold text-white hover:text-[#FF5500] transition-colors">
+            <span>Can college coaches actually use these highlights for evaluation?</span>
+            <svg class="faq-icon w-5 h-5 text-zinc-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm text-zinc-400 leading-relaxed border-t border-white/5 pt-4">
+            Yes, 100%. Unlike random TikTok edits with distracting filters, our Recruiter and All-American tapes include player bio cards (GPA, verified height, wingspan, jersey #), isolation spotting circles before each play, and real game context that scouts and college coaches demand.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-white/10 py-12 px-6 md:px-12 z-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      
+      <!-- Logo Branding & Slogan -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full overflow-hidden border border-white/20 bg-black">
+          <img src="assets/logo.jpg" alt="Legacy Sports Media" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <span class="font-display text-xl tracking-wider text-white">LEGACY SPORTS MEDIA</span>
+          <p class="text-xs text-zinc-500">Built for Hoopers. Designed for the Next Level.</p>
+        </div>
+      </div>
+
+      <!-- Quick Nav Links -->
+      <div class="flex items-center gap-6 text-xs text-zinc-400">
+        <a href="#showcase" class="hover:text-white transition-colors">Roster</a>
+        <a href="#social-feed" class="hover:text-white transition-colors">Featured Drops</a>
+        <a href="#services" class="hover:text-white transition-colors">Packages</a>
+        <a href="#booking" class="hover:text-white transition-colors">Athlete Intake</a>
+      </div>
+
+      <!-- Social & Direct Contact Links -->
+      <div class="flex items-center gap-4 text-xs">
+        <a href="https://instagram.com/legacysmedia" target="_blank" class="text-zinc-400 hover:text-white transition-colors flex items-center gap-1">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>@legacysmedia</span>
+        </a>
+        <a href="https://x.com/legacysmedia" target="_blank" class="text-zinc-400 hover:text-white transition-colors flex items-center gap-1">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>@legacysmedia</span>
+        </a>
+        <a href="mailto:contact@legacysports.media" class="text-[#FF5500] hover:underline font-semibold font-mono-stats">
+          contact@legacysports.media
+        </a>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-600">
+      <p>&copy; 2026 Legacy Sports Media. All rights reserved.</p>
+      <p class="mt-2 sm:mt-0 font-mono-stats">Payment accepted via Square, Venmo & Zelle.</p>
+    </div>
+  </footer>
+
+  <!-- Modal: Media Lightbox & Asset View -->
+  <div id="media-modal" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl hidden items-center justify-center p-4 md:p-8">
+    <div class="relative w-full max-w-4xl bg-zinc-950 border border-white/20 rounded-3xl p-6 md:p-8 shadow-2xl">
+      <button id="modal-close-btn" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white text-zinc-300 hover:text-black flex items-center justify-center transition-all z-20">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <div id="modal-dynamic-content" class="mt-2">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Athlete Intake Confirmation Receipt -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-xl hidden items-center justify-center p-4">
+    <div class="relative w-full max-w-lg bg-zinc-950 border border-white/20 rounded-3xl p-8 text-center shadow-2xl">
+      <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center mx-auto mb-4">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+      </div>
+
+      <span class="text-xs font-mono-stats text-[#FF5500] uppercase font-bold tracking-widest">Intake Received</span>
+      <h3 class="text-2xl font-bold text-white mt-1">Your Legacy Starts Now!</h3>
+      <p class="text-zinc-400 text-sm mt-2">
+        We've received your footage submission and details. An editor from Legacy Sports Media is reviewing your film.
+      </p>
+
+      <div id="confirm-details" class="my-6">
+        <!-- Injected dynamically -->
+      </div>
+
+      <div class="space-y-3">
+        <button onclick="closeConfirmModal()" class="w-full py-3.5 rounded-full bg-[#FF5500] hover:bg-[#e04b00] text-white font-bold text-sm transition-all shadow-lg glow-orange-sm">
+          Done & Return to Site
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>
